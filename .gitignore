@@ -1,0 +1,16 @@
+# Credentials – never commit the real .env
+.env
+
+# macOS metadata
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
